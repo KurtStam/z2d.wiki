@@ -12,7 +12,14 @@ After running the z2d scripts.
 
 To copy the microSD card to an image on disk use
 
+~~~~
 sudo dd bs=1m of=centos-7-docker-20161029-longsleep-pine64-8GB.img if=/dev/rdisk2
+tar cfJ centos-7-docker-20161029-longsleep-pine64-8GB.img.tar.xz centos-7-docker-20161029-longsleep-pine64-8GB.img
+~~~~
+
+Finally upload to the release.
+
+
 
 
 Handy commands
@@ -47,4 +54,3 @@ mount -t auto  -o loop,offset=73400320 xubuntu-xenial-mate-20160528-longsleep-pi
 ~~~~
 
 and now you can browse the partition at /mnt/tmp.
-
